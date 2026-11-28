@@ -30,6 +30,6 @@ jobs:
       - run: bunx biome ci .
       - run: bun run typecheck
 
-      - uses: alpercitak/fasttrack@v0.2.2
+      - uses: alpercitak/fasttrack@v0.3.2
         with:
           args: --build --test --affected --verbose
